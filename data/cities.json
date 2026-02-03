@@ -1,0 +1,11 @@
+{
+    "province": "Chubut",
+    "country": "Argentina",
+    "cities": [
+        "Comodoro Rivadavia",
+        "Trelew",
+        "Puerto Madryn",
+        "Esquel",
+        "Rawson"
+    ]
+}
